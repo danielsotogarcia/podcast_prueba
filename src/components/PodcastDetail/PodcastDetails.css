@@ -1,0 +1,4 @@
+.podcast-details-wrapper {
+    display: flex;
+    justify-content: flex-start;
+}

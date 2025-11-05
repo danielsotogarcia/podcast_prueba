@@ -1,0 +1,28 @@
+.episode-details-wrapper {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.container-episode-header {
+  width: 700px;
+  margin-left: 20px;
+  padding: 20px;
+  font-family: sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.episode-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.episode-description {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.episode-player {  
+  outline: none;
+}

@@ -1,0 +1,7 @@
+.podcast-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 218px);
+  grid-auto-flow: row;
+  gap: 40px;
+  justify-content: flex-start;
+}

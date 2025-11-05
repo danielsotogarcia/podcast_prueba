@@ -1,0 +1,8 @@
+.title {
+  color: rgb(95, 158, 160);
+  cursor: pointer;
+}
+
+.title:hover {
+  color: rgb(21, 81, 83)
+}
